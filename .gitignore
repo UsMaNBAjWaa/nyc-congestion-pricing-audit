@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+.venv/
+env/
+.env
+
+# Data and Artifacts (generated)
+data/
+*.log
+pipeline.log
+pipeline_test.log
+# We will keep visualizations and outputs for demonstration purposes in this portfolio project,
+# but typically these might be ignored in a pure code repo.
+# If they are large, uncomment the following:
+# outputs/
+# reports/
+
+# OS
+.DS_Store
+Thumbs.db

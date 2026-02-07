@@ -1,0 +1,2 @@
+correlation,regression_slope,regression_intercept,r_squared,p_value,elasticity,avg_trips_rainy_days,avg_trips_non_rainy_days,rain_impact_percent,wettest_month,wettest_month_precip
+0.09616332523233231,93.09175717556602,24054.84543320349,0.009247385119739321,0.0664833041589852,0.011221755336770162,25243.79775280899,24032.485507246376,5.040311977707734,5,178.3
